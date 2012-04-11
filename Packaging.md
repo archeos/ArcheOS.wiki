@@ -22,3 +22,10 @@ A bunch of useful links and guides
 * [http://lintian.debian.org/](http://lintian.debian.org/)
 
 From the official website: _Lintian dissects Debian packages and tries to find bugs and policy violations. It contains automated checks for many aspects of Debian policy as well as some checks for common errors._
+
+
+## List of the packages included in ArcheOS
+
+This is the list of software included in the current version of ArcheOS.
+The page contains also some useful information on each program included.
+package_list: list of packages with the version and the source
