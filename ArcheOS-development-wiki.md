@@ -3,4 +3,11 @@ Please feel free to add anything you want here (just stuff related!).
 
 ## Teams/Sections
 
-|Packaging|SQA|Website|Promotion and Communications|Configuration|Artwork|Builder|Documentation|
+* [Packaging](https://github.com/archeos/ArcheOS/wiki/Packaging)
+* SQA
+* Website
+* Promotion and Communications
+* Configuration
+* Artwork
+* Builder
+* Documentation
