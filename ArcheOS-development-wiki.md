@@ -1,2 +1,6 @@
 Welcome to the ArcheOS development wiki!
 Please feel free to add anything you want here (just stuff related!).
+
+## Teams/Sections
+
+|Packaging|SQA|Website|Promotion and Communications|Configuration|Artwork|Builder|Documentation|
