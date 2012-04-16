@@ -4,3 +4,6 @@ Regarding bugs and specific features please refer to issues on github marked wit
 * Migrate all ArcheOS packages to source (quilt) format on github
 * Use Debian wheezy as base distribution
 * Use Gnome3 as default desktop environment 
+* Use tasksel to select and install common ArcheOS metapackages (archeos-gis, archeos-cad, etc.) during installation
+
+
