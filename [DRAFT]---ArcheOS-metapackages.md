@@ -31,7 +31,7 @@ On the archeos/ArcheOS repository will remain only the **gnome-core.list** and *
 
 This will bring some advantages:
 
-1. Will be more simpler to add only a specific section of packages into ArcheOS, eg. only archeos-gis for people interested in geographical information systems. This can be also done during installation using tasksel.
+1. Will be more simpler to add only a specific section of packages into ArcheOS, eg. only **archeos-gis** for people interested in geographical information systems. This can be also done during installation using [tasksel](http://wiki.debian.org/tasksel).
 2. This will help ArcheOS Team to manage installed system, proposing upgrades and installing new software. To do this only updating the metapackages will be needed.
 3. Will be more simple to upgrade the entire system from one version to another.
 4. This will also mean less modification on the archeos/ArcheOS repository focusing mainly on package management.
