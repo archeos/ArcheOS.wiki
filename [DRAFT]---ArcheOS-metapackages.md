@@ -35,4 +35,4 @@ This will bring some advantages:
 2. This will help ArcheOS Team to manage installed system, proposing upgrades and installing new software. To do this only updating the metapackages will be needed.
 3. Will be more simple to upgrade the entire system from one version to another.
 4. This will also mean less modification on the archeos/ArcheOS repository focusing mainly on package management.
-5. Clearer division between package sections.
+5. Clearer division between package sections, also to address issues.
