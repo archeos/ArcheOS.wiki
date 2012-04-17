@@ -6,4 +6,5 @@ Packages are manually inserted into one of these files following this schema:
 * Packages that are part of the minimal gnome subsistem are inserted into **gnome-core.list**
 * Software that ArcheOS takes from the official Debian repositories are inserted into **archeos-core.list**
 * Software packaged by the ArcheOS Team or in any case inserted into the ArcheOS APT repository (http://repos.archeos.eu/apt/) should go into **archeos-extras.list**
- 
+
+
