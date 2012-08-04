@@ -1,5 +1,4 @@
 *ArcheOS Theodoric*
-
 |Tipology|Package name|License|Description|version|source|link|notes|menu entry|
 
 |CAD|LibreCAD|GPLv2|LibreCAD is a free Open Source CAD|1.0.2|repos|http://librecad.org/cms/home.html |it replaces QCAD (ArcheOS Caesar)|yes|
