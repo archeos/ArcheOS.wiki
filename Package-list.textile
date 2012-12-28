@@ -29,6 +29,7 @@
 |3D graphic|Blender|Very fast and versatile 3D modeller/renderer|2.49+dfsg-2|repos|http://www.blender.org/||yes|
 |3D graphic|MakeHuman|software for the modelling of 3-Dimensional humanoid characters|1.0 alpha3b|repos|http://www.makehuman.org/blog/index.php||yes|
 |3D graphic|WhiteDune|graphical VRML97 viewer, editor, 3D modeller and animation tool|0.28.14-1|repos|http://vrml.cip.ica.uni-stuttgart.de/dune/||yes|
+|3D graphic|Virtual Terrain Project|Software to develop 3D digital form. CAD, GIS, visual simulation, surveying and remote sensing, etc...|1.11|packaged|http://vterrain.org/||no|
 |Raster graphic|GIMP|the GNU Image Manipulation Program|2.6|repos|http://www.gimp.org/||yes|
 |Viewer|GwenView|image viewer for KDE 4|4.3.1-1|repos|http://gwenview.sourceforge.net/|Available by default?|yes|
 |Vector graphiv|Alchemy|drawing program for hand-made sketch|0.08|packaged|http://al.chemy.org/||yes|
