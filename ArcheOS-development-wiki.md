@@ -9,6 +9,6 @@ Please feel free to add anything you want here (just stuff related!).
 * Website
 * Promotion and Communications
 * Configuration
-* Artwork
+* [Artwork](https://github.com/archeos/ArcheOS/wiki/Artwork)
 * Builder
 * Documentation
