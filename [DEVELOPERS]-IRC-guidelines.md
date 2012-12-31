@@ -1,1 +1,3 @@
-TODO
+Network: FreeNode
+
+Channel: #archeos
