@@ -14,3 +14,9 @@ Here are some artwork usually done for every new release. The artwork is referre
 Here are some old artwork done for different reasons.
 
 ![ArcheOS commercial](http://3.bp.blogspot.com/-GNhobq2qRLk/T7ShtWv9iJI/AAAAAAAAAPY/vdge0r86bP0/s320/archeos_evol_revol.jpg)
+"ArcheOS commercial" (Kathi Feistmantl, Luca Bezzi)
+
+http://www.archeofoss.org/wordpress/wp-content/uploads/2012/04/logo_archeofoss_2008.png
+"ArcheoFOSS logo 2008" (Luca Bezzi, Denis Francisci)
+
+
