@@ -9,6 +9,16 @@ Here are some artwork usually done for every new release. The artwork is referre
 
 ![Caesar](http://3.bp.blogspot.com/-DVll6b0SZYw/T6JAXZE3DQI/AAAAAAAAAO0/DMW1aL4Jljk/s320/archeos_4-0_caesar.png)
 
+## Wallpapers
+Here are the wallpapers from the community:
+![wallpaper Ricardo Gaidao](http://www.archeos.eu/wiki/lib/exe/fetch.php?cache=&media=wiki:optionalwallpaper.jpg)
+
+And here the official wallpapers of ArcheOS 4:
+![Wallpaper Alberto Cosner 01](http://www.archeos.eu/wiki/lib/exe/fetch.php?cache=&media=wiki:wallpaper1.png)
+
+![Wallpaper Alberto Cosner 02](http://www.archeos.eu/wiki/lib/exe/fetch.php?cache=&media=wiki:wallpaper4.png)
+
+![Wallpaper Alberto Cosner 03](http://www.archeos.eu/wiki/lib/exe/fetch.php?cache=&w=900&h=636&media=wiki:wallpaper5.png)
 
 ## Various artwork
 Here are some old artwork done for different reasons.
