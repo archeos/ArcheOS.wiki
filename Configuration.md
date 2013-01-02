@@ -1,5 +1,11 @@
 ## Iceweasel
 
+### Useful links
+
+https://developer.mozilla.org/en-US/docs/XUL/School_tutorial/Introduction?redirectlocale=en-US&redirectslug=XUL_School%2FIntroduction
+
+### Customization
+
 Homepage: http://www.archeos.eu
 
 Bookmark: http://vai.uibk.ac.at/dadp/doku.php?id=start
