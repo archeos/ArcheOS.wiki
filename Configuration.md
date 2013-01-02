@@ -2,6 +2,8 @@
 
 ### Useful links
 
+https://builder.addons.mozilla.org/tutorial/
+
 https://developer.mozilla.org/en-US/docs/XUL/School_tutorial/Introduction?redirectlocale=en-US&redirectslug=XUL_School%2FIntroduction
 
 ### Customization
