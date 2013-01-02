@@ -8,7 +8,7 @@ https://developer.mozilla.org/en-US/docs/XUL/School_tutorial/Introduction?redire
 
 Homepage: http://www.archeos.eu
 
-Bookmark: http://vai.uibk.ac.at/dadp/doku.php?id=start
+Bookmarks: http://vai.uibk.ac.at/dadp/doku.php?id=start
 
 Web Applications: 
 * phpPgAdmin
