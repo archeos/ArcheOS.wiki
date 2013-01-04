@@ -8,7 +8,20 @@ The image below shows the written used, until now, as the official logo of Arche
 ## Codename artwork
 Here are some artwork usually done for every new release. The artwork is referred to the codename.
 
-![Caesar](http://3.bp.blogspot.com/-DVll6b0SZYw/T6JAXZE3DQI/AAAAAAAAAO0/DMW1aL4Jljk/s320/archeos_4-0_caesar.png)
+![Akhenaton](http://www.archeos.eu/wiki/lib/exe/fetch.php?w=200&media=immagini:archeos_1_akenathon.png)
+Akhenaton (Luca Bezzi)
+
+![Sargon](http://www.archeos.eu/wiki/lib/exe/fetch.php?w=200&media=immagini:archeos_2_sargon.png)
+Sargon (Luca Bezzi)
+
+![Xenophon](http://www.archeos.eu/wiki/lib/exe/fetch.php?w=200&media=immagini:archeos_3_xenophon.png)
+Xenophon (Luca Bezzi)
+
+![Caesar](http://www.archeos.eu/wiki/lib/exe/fetch.php?w=200&media=immagini:archeos_4_caesar.png)
+Caesar (Luca Bezzi)
+
+![Theodoric](http://www.archeos.eu/wiki/lib/exe/fetch.php?w=200&media=immagini:archeos_5_theodoric.png)
+Theodoric (Cicero Moraes)
 
 ## Wallpapers
 Here are the wallpapers from the community:
