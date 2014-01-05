@@ -22,6 +22,7 @@ All packages should be inserted as dependencies into one of these metapackages:
 * archeos-db 
 * archeos-graphics
 * archeos-photogrammetry
+* archeos-publishing
 * archeos-science
 * archeos-other
 
