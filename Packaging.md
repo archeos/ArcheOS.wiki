@@ -11,8 +11,6 @@ Is very important to understand why and how a software can be put in a standard 
 
 * [http://www.debian.org/doc/maint-guide/](http://www.debian.org/doc/maint-guide/)
 The new maintainers' guide, start here and you'll become soon an expert in Debian!
-* [http://www.ibm.com/developerworks/library/l-setup-debpkg-pr/](http://www.ibm.com/developerworks/library/l-setup-debpkg-pr/)
-Nice IBM tutorial to understand naming conventions, dpkg tools, control files and many other interesting things.
 * [http://www.debian.org/distrib/packages](http://www.debian.org/distrib/packages)
 Always check the official database, when you don't know if a packages exist or not. Please get acquainted with this and other official Debian tools.
 * [http://www.debian.org/doc/packaging-manuals/java-policy/](http://www.debian.org/doc/packaging-manuals/java-policy/)
