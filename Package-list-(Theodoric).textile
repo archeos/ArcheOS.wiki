@@ -4,6 +4,7 @@
 |CAD|LibreCAD|GPLv2|LibreCAD is a free Open Source CAD|1.0.2|repos|http://librecad.org/cms/home.html |it replaces QCAD (ArcheOS Caesar)|yes|
 |CAD|FreeCAD|LGPLv2, GPLv2|FreeCAD is a parametric 3D modeler for CAD, MCAD, CAx, CAE and PLM.|0.12.5284-dfsg-7|repos|http://sourceforge.net/apps/mediawiki/free-cad/index.php?title=Main_Page ||yes|
 |Darktable|raw developer|GPLv3|photography workflow application and RAW developer|1.0.4-1+deb7u2|repos|http://www.darktable.org/||yes|
-|Publishing|IPE|GPLv3|Editor for creating figures in PDF or Postscript|2.7|repos|http://ipe7.sourceforge.net/ ||yes|
+|Publishing|IPE|GPLv3|Editor for creating figures in PDF or Postscript|7.2.1-1|repos|http://ipe7.sourceforge.net/ ||yes|
 |Publishing|JabRef|GPL|Bibliography reference manager.|2.7|repos|http://jabref.sourceforge.net/ ||yes|
+|Publishing|Scribus|GPL|Cross-platform LaTeX editor.|1.4.0|repos|http://www.scribus.net/canvas/Scribus ||yes|
 |Publishing|Texmaker|GPLv2|Cross-platform LaTeX editor.|3.3.4-1|repos|http://www.xm1math.net/texmaker/ ||yes|
