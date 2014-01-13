@@ -5,6 +5,10 @@ The image below shows the written used, until now, as the official logo of Arche
 ![ArcheOS written logo](http://1.bp.blogspot.com/-aqpIleapA0Y/ULOyvc3kfdI/AAAAAAAAAsQ/D6TIAoNKYMs/s1600/archeos_scritto.jpg)
 (Alessandro Bezzi)
 
+## Banner
+
+![Theodoric](http://www.museidironzone.it/archeos/artwork/archeos_5_banner_v01.png) (Cicero Moraes)
+
 ## Codename artwork
 Here are some artwork usually done for every new release. The artwork is referred to the codename.
 
