@@ -10,6 +10,10 @@ Prerequisite
 - Be confortable with Git [links]
 - Running a Debian based Operating System (Debian, Ubuntu)
 
+Check the licence of the package
+--------------------------------
+OSI/DFSG
+
 Check if package is already "debianized" somehow
 ---------------------------------------------------
 - On upstream website (exemple RStudio)
