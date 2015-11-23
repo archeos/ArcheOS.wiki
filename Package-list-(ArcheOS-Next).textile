@@ -1,8 +1,7 @@
 *ArcheOS Caesar*
 
 |Tipology|Package name|Description|version|source|link|notes|menu entry|license|
-|CAD|LibreCAD|LibreCAD is an application for computer aided design (CAD) in 2D.
-|2.0.4-1|repos|http://librecad.org/cms/home.html|since ArcheOS Theodoric it replaces QCAD|yes|GPLv2|
+|CAD|LibreCAD|LibreCAD is an application for computer aided design (CAD) in 2D.|2.0.4-1|repos|http://librecad.org/cms/home.html|since ArcheOS Theodoric it replaces QCAD|yes|GPLv2|
 |CAD|FreeCAD|An extensible Open Source CAx program (alpha)|0.9.2646.5-1+b1|repos|http://juergen-riegel.net/FreeCAD/Docu/index.php?title=Main_Page||yes|
 |Database|pgadmin3|database design and management application for use with PostgreSQL|1.10.5-1|repos|http://www.pgadmin.org/||yes|
 |Database|phpPgAdmin|web-based administration tool for PostgreSQL|4.2.2-1|repos|http://phppgadmin.sourceforge.net/||yes|
