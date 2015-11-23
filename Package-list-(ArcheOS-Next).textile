@@ -1,7 +1,6 @@
 *ArcheOS Caesar*
 
 |Tipology|Package name|Description|version|source|link|notes|menu entry|
-| |git|fast, scalable, distributed revision control system|1.6.5-1|repos|"http://git-scm.com/":http://git-scm.com/|used to build the distro|no|
 |CAD|QCAD|Qcad is a professional CAD system such as AutoCAD(R) and many others|2.0.5.0|repos|http://www.qcad.org/qcad.html|the version available is the "Community edition"|yes|
 |CAD|FreeCAD|An extensible Open Source CAx program (alpha)|0.9.2646.5-1+b1|repos|http://juergen-riegel.net/FreeCAD/Docu/index.php?title=Main_Page||yes|
 |Database|pgadmin3|database design and management application for use with PostgreSQL|1.10.5-1|repos|http://www.pgadmin.org/||yes|
@@ -55,3 +54,4 @@
 |WebGIS|pmapper|framework intended to offer broad functionality and multiple configurations in order to facilitate the setup of a MapServer application based on PHP/MapScript|4.0-beta|repos|http://www.pmapper.net/download.shtml||no, but we can insert a webpage as an example|
 |WebGIS|GeoServer|GeoServer is an open source software server written in Java that allows users to share and edit geospatial data|2.0.2|packaged|http://geoserver.org/display/GEOS/Welcome|Probabily /etc/init.d/... has to be modified in order to start geoserver at the beginning|no, but we can insert a webpage as an example|
 |WebGIS|MapServer|MapServer is an Open Source platform for publishing spatial data and interactive mapping applications to the web|5.6.5|repos|http://mapserver.org/||no, but we can insert a webpage as an example|
+|Utility |git|fast, scalable, distributed revision control system|1.6.5-1|repos|"http://git-scm.com/":http://git-scm.com/|used to build the distro|no|
