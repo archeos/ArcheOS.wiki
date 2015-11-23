@@ -1,4 +1,4 @@
-*ArcheOS Caesar*
+*ArcheOS-next*
 
 CAD
 This group is reviewed and ready to be inserted in ArcheOS-next. No packaging is needed.
@@ -25,9 +25,12 @@ Changelog: PgModeler replace PgDesigner
 |Database|Tellico|collection manager for books, videos, music|2.3.9+dfsg.1-1|repos|http://tellico-project.org/||yes|GPL|
 
 DENDROCHRONOLOGY
+This group is reviewed both of the software need packaging for ArcheOS-next.
+Changelog: Tellervo Desktop replaces Corina (no more developed). Added Tricycle (to convert data format)
 
 |Tipology|Package name|Description|version|source|link|notes|menu entry|license|
-|Dendrochronology|Corina|Corina is an open source, freely available, dendrochronology program used and developed by the Cornell Tree-Ring Laboratory|2.11-1|packaged|http://dendro.cornell.edu/corina/index.php||yes|
+|Dendrochronology|Tellervo|A database enabled desktop and server applications for measuring and curating dendrochronological samples|1.2.0|to be packaged|http://www.tellervo.org/|We should need just the desktop application|yes|GPL?|
+|Dendrochronology|Tricycle|TRiCYCLE is a standalone desktop application for converting between any one of 25 different dendro data file formats.|0.3.0|to be packaged|http://www.tridas.org/tricycle/||yes|GPL?|
 
 |GIS|GRASS|Geographic Resources Analysis Support System|6.4.0~rc5-2+b2|repos|http://grass.itc.it/|Should be built from source?|yes|
 |GIS|OpenJump|OpenJUMP is an open source Geographic Information System (GIS) written in the Java programming language|1.3|packaged|http://jump-pilot.sourceforge.net/|package done|yes|
