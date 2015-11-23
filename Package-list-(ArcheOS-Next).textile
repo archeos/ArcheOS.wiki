@@ -12,9 +12,9 @@
 |Database|SQLite Browser|DB Browser for SQLite is a high quality, visual, open source tool to create, design, and edit database files compatible with SQLite.|3.2.0-1|repos|http://sqlitebrowser.org/|It is the evolution of the old SQLite Data Browser (of ArcheOS Caesar and Theodoric)|yes|GPLv3; Mozilla Public License v2|
 |Database|spatialite|the SpatiaLite extension enables SQLite to support spatial data too|4.1.1-4|repos|https://www.gaia-gis.it/fossil/spatialite-tools/index||no|GPLv3|
 |Database|spatialite-gui|An user friendly GUI tool for SpatiaLite|1.7.1-5|packaged|https://www.gaia-gis.it/fossil/spatialite_gui/index||yes|GPLv3|
+|Database|Tellico|collection manager for books, videos, music|2.3.9+dfsg.1-1|repos|http://tellico-project.org/||yes|GPL|
 
-|Database|spatialite-gis|An elementary simple, minimalistic GIS tool built on the top of SpatiaLite|1.0-ALPHA-1|packaged|http://www.gaia-gis.it/spatialite/||yes|
-|Database|Tellico|collection manager for books, videos, music|1.3.5-1|repos|http://tellico-project.org/||yes|
+
 |Dendrochronology|Corina|Corina is an open source, freely available, dendrochronology program used and developed by the Cornell Tree-Ring Laboratory|2.11-1|packaged|http://dendro.cornell.edu/corina/index.php||yes|
 |GIS|GRASS|Geographic Resources Analysis Support System|6.4.0~rc5-2+b2|repos|http://grass.itc.it/|Should be built from source?|yes|
 |GIS|OpenJump|OpenJUMP is an open source Geographic Information System (GIS) written in the Java programming language|1.3|packaged|http://jump-pilot.sourceforge.net/|package done|yes|
@@ -22,6 +22,7 @@
 |GIS|QGIS|user friendly Open Source Geographic Information System|1.3.0|repos|http://www.qgis.org/||yes|
 |GIS|uDig|user-friendly Desktop Internet GIS|1.1.1|packaged|http://udig.refractions.net/download/||yes|
 |GIS|gvSIG|tool oriented to manage geographic information|1.9|packaged|http://www.gvsig.gva.es/inicio-gvsig/||yes|
+|GIS|spatialite-gis|An elementary simple, minimalistic GIS tool built on the top of SpatiaLite|1.0-ALPHA-1|packaged|http://www.gaia-gis.it/spatialite/||yes|
 |GPS|GpsDrive|Car navigation system|2.10~pre4-6.dfsg-3+b1|repos|http://www.gpsdrive.de/||yes|
 |GPS|GPSBabel|Free software for GPS data conversion and transfer|1.3.6|repos|http://www.gpsbabel.org/download.html||yes|
 |IBM|PMVS2|multi-view stereo software that takes a set of images and camera parameters, then reconstructs 3D structure of an object or a scene visible in the images|2|packaged|http://grail.cs.washington.edu/software/pmvs/|GUI under development by Alessandro||
