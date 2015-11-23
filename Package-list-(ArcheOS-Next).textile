@@ -5,7 +5,6 @@
 |CAD|FreeCAD|An extensible Open Source CAx program|0.14.3702+dfsg-3|repos|http://www.freecadweb.org/|new entry of ArcheOS Caesar, still valid|yes|LGPLv2+|
 |Database|pgadmin3|database design and management application for use with PostgreSQL|1.20.0~beta2-1|repos|http://www.pgadmin.org/|This software is in ArcheOS since v 1|yes|PostgreSQL License|
 |Database|phpPgAdmin|web-based administration tool for PostgreSQL|5.1-1.1|repos|http://phppgadmin.sourceforge.net/doku.php|This software is in ArcheOS since v 1|yes|GPL|
-|Database|pgDesigner|software  model pgsql database|1.2.2|to be packaged|http://pgdesigner.sourceforge.net/en/index.html|waiting for community opinion about the needs of this software in ArcheOS-next|yes|GPL|
 |Database|PostgreSQL|object-relational SQL database|8.4.1-1|repos|http://www.postgresql.org/||no|
 |Database|PostGIS|geographic objects support for PostgreSQL|1.3.6-2|repos|http://postgis.refractions.net/||no|
 |Database|sqlite3|Embeddable SQL Database|3.6.10-1|repos|http://www.sqlite.org/||no|
@@ -55,3 +54,9 @@
 |WebGIS|GeoServer|GeoServer is an open source software server written in Java that allows users to share and edit geospatial data|2.0.2|packaged|http://geoserver.org/display/GEOS/Welcome|Probabily /etc/init.d/... has to be modified in order to start geoserver at the beginning|no, but we can insert a webpage as an example|
 |WebGIS|MapServer|MapServer is an Open Source platform for publishing spatial data and interactive mapping applications to the web|5.6.5|repos|http://mapserver.org/||no, but we can insert a webpage as an example|
 |Utility |git|fast, scalable, distributed revision control system|1.6.5-1|repos|"http://git-scm.com/":http://git-scm.com/|used to build the distro|no|
+
+SOFTWARE UNDER REVIEW
+
+|Tipology|Package name|Description|version|source|link|notes|menu entry|license|
+|Database|pgDesigner|software  model pgsql database|1.2.2|to be packaged|http://pgdesigner.sourceforge.net/en/index.html|waiting for community opinion about the needs of this software in ArcheOS-next|yes|GPL|
+
