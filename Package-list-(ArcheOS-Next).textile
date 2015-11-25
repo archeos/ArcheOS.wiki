@@ -29,7 +29,7 @@ This group is reviewed both of the software need packaging for ArcheOS-next.
 Changelog: Tellervo Desktop replaces Corina (no more developed). Added Tricycle (to convert data format)
 
 |Tipology|Package name|Description|version|source|link|notes|menu entry|license|
-|Dendrochronology|Tellervo|A database enabled desktop and server applications for measuring and curating dendrochronological samples|1.2.0|to be packaged|http://www.tellervo.org/|We should need just the desktop application|yes|GPL?|
+|Dendrochronology|Tellervo|A database enabled desktop and server applications for measuring and curating dendrochronological samples|1.2.0|to be packaged|http://www.tellervo.org/|We should need just the desktop application|yes|GPLv3|
 |Dendrochronology|Tricycle|TRiCYCLE is a standalone desktop application for converting between any one of 25 different dendro data file formats.|0.3.0|to be packaged|http://www.tridas.org/tricycle/||yes|GPL?|
 
 |GIS|GRASS|Geographic Resources Analysis Support System|6.4.4-1|repos|http://grass.itc.it/|We should consider also v 7|yes|GPL|
