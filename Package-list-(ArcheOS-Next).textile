@@ -32,13 +32,13 @@ Changelog: Tellervo Desktop replaces Corina (no more developed). Added Tricycle 
 |Dendrochronology|Tellervo|A database enabled desktop and server applications for measuring and curating dendrochronological samples|1.2.0|to be packaged|http://www.tellervo.org/|We should need just the desktop application|yes|GPL?|
 |Dendrochronology|Tricycle|TRiCYCLE is a standalone desktop application for converting between any one of 25 different dendro data file formats.|0.3.0|to be packaged|http://www.tridas.org/tricycle/||yes|GPL?|
 
-|GIS|GRASS|Geographic Resources Analysis Support System|6.4.0~rc5-2+b2|repos|http://grass.itc.it/|Should be built from source?|yes|
-|GIS|OpenJump|OpenJUMP is an open source Geographic Information System (GIS) written in the Java programming language|1.3|packaged|http://jump-pilot.sourceforge.net/|package done|yes|
-|GIS|SAGA|System for Automated Geoscientific Analyses|2.0.4|packaged|http://www.saga-gis.org/en/index.html|package done|yes|
-|GIS|QGIS|user friendly Open Source Geographic Information System|1.3.0|repos|http://www.qgis.org/||yes|
-|GIS|uDig|user-friendly Desktop Internet GIS|1.1.1|packaged|http://udig.refractions.net/download/||yes|
-|GIS|gvSIG|tool oriented to manage geographic information|1.9|packaged|http://www.gvsig.gva.es/inicio-gvsig/||yes|
-|GIS|spatialite-gis|An elementary simple, minimalistic GIS tool built on the top of SpatiaLite|1.0-ALPHA-1|packaged|http://www.gaia-gis.it/spatialite/||yes|
+|GIS|GRASS|Geographic Resources Analysis Support System|6.4.4-1|repos|http://grass.itc.it/|We should consider also v 7|yes|GPL|
+|GIS|OpenJump|OpenJUMP is an open source Geographic Information System (GIS) written in the Java programming language|1.3|packaged|http://jump-pilot.sourceforge.net/|we should consider the possibility to drop this software|to be packaged|yes|GPL|
+|GIS|QGIS|user friendly Open Source Geographic Information System|1.3.0|repos|http://www.qgis.org/|it could just replace openjump, thanks to the new drawing tools|yes|GPL|
+|GIS|gvSIG|tool oriented to manage geographic information|1.9|packaged|http://www.gvsig.gva.es/inicio-gvsig/|It is necessary to add the 3D extension|yes|GPL|
+|GIS|spatialite-gis|An elementary simple, minimalistic GIS tool built on the top of SpatiaLite|1.0-ALPHA-1|to be packaged|http://www.gaia-gis.it/spatialite/|We should consider if this software is really needed|yes|GPL|
+
+
 |GPS|GpsDrive|Car navigation system|2.10~pre4-6.dfsg-3+b1|repos|http://www.gpsdrive.de/||yes|
 |GPS|GPSBabel|Free software for GPS data conversion and transfer|1.3.6|repos|http://www.gpsbabel.org/download.html||yes|
 |IBM|PMVS2|multi-view stereo software that takes a set of images and camera parameters, then reconstructs 3D structure of an object or a scene visible in the images|2|packaged|http://grail.cs.washington.edu/software/pmvs/|GUI under development by Alessandro||
