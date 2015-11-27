@@ -54,6 +54,11 @@ This group is reviewed the only software is already packaged. No changelogs.
 |Tipology|Package name|Description|version|source|link|notes|menu entry|license|
 |GPS|GPSBabel|Free software for GPS data conversion and transfer|1.5.0-3|repos|http://www.gpsbabel.org/download.html|Used to download data from GPS devices and to convert formats|yes|
 
+HARDWARE
+
+|Tipology|Package name|Description|version|source|link|notes|menu entry|license|
+|Hardware|Total Open Station|Software to download and convert data from Total Stations|0.3-4|repos|http://tops.iosa.it/|It seems to miss a menu entry|yes|GPL?|
+|Hardware|Cura|3D printing software|0.3-4|official binary package|http://tops.iosa.it/||yes|Afero GPL?|
 
 |IBM|PMVS2|multi-view stereo software that takes a set of images and camera parameters, then reconstructs 3D structure of an object or a scene visible in the images|2|packaged|http://grail.cs.washington.edu/software/pmvs/|GUI under development by Alessandro||
 |IBM|CMVS|CMVS takes the output of a structure-from-motion (SfM) software as input, then decomposes the input images into a set of image clusters of managable size||packaged|http://grail.cs.washington.edu/software/cmvs/||no|
