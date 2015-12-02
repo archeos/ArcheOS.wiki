@@ -87,7 +87,6 @@ Hardware group is reviewed. TOPS comes now up to date from Jessie's repos. Cura 
 |Photogrammetry|e-foto|free digital photogrammetric workstation|0.1|packaged|http://www.efoto.eng.uerj.br/||yes, for each module|
 |Single View Reconstruction|jSVR|implementation of the single view reconstruction technique in Java|0.5beta|packaged|http://svr.sourceforge.net/node8.php||yes|
 |Voxel|ParaView|open-source, multi-platform data analysis and visualization application|3.6.1|repos|http://www.paraview.org/||yes|
-|Total Station|Total Open Station|free software program for downloading and processing data from total station devices|v0.2dev|packaged|http://tops.berlios.de/||yes|
 |WebGIS|josm|JOSM is an editor for OpenStreetMap (OSM) written in Java|0.0.svn3329-1|repos|http://josm.openstreetmap.de/||yes|
 |WebGIS|pmapper|framework intended to offer broad functionality and multiple configurations in order to facilitate the setup of a MapServer application based on PHP/MapScript|4.0-beta|repos|http://www.pmapper.net/download.shtml||no, but we can insert a webpage as an example|
 |WebGIS|GeoServer|GeoServer is an open source software server written in Java that allows users to share and edit geospatial data|2.0.2|packaged|http://geoserver.org/display/GEOS/Welcome|Probabily /etc/init.d/... has to be modified in order to start geoserver at the beginning|no, but we can insert a webpage as an example|
