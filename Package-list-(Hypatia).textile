@@ -66,8 +66,13 @@ Hardware group is reviewed. TOPS comes now up to date from Jessie's repos. Cura 
 |Hardware|Total Open Station|Software to download and convert data from Total Stations|0.3-4|repos|http://tops.iosa.it/|It seems to miss a menu entry|yes|GPL?|
 |Hardware|Cura|3D printing software|0.3-4|official binary package|http://tops.iosa.it/||yes|Afero GPL?|
 
+SfM - MVS
+SfM - MVS software to perform archaeological 3D documentation.
+
 |IBM|PMVS2|multi-view stereo software that takes a set of images and camera parameters, then reconstructs 3D structure of an object or a scene visible in the images|2|packaged|http://grail.cs.washington.edu/software/pmvs/|GUI under development by Alessandro||
 |IBM|CMVS|CMVS takes the output of a structure-from-motion (SfM) software as input, then decomposes the input images into a set of image clusters of managable size||packaged|http://grail.cs.washington.edu/software/cmvs/||no|
+
+
 |3D graphic|Blender|Very fast and versatile 3D modeller/renderer|2.49+dfsg-2|repos|http://www.blender.org/||yes|
 |3D graphic|MakeHuman|software for the modelling of 3-Dimensional humanoid characters|1.0 alpha3b|repos|http://www.makehuman.org/blog/index.php||yes|
 |3D graphic|WhiteDune|graphical VRML97 viewer, editor, 3D modeller and animation tool|0.28.14-1|repos|http://vrml.cip.ica.uni-stuttgart.de/dune/||yes|
