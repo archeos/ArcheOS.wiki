@@ -10,7 +10,7 @@ Changelog: FreeCAD now has no problem in being part of ArcheOS.
 
 DB
 This group is reviewed 99% of the software is ready to be inserted in ArcheOS-next. Just PgModeler needs to be packaged.
-Changelog: PgModeler replace PgDesigner
+Changelog: PgModeler replace PgDesigner; Added shp2pgsql and shp2pgsql-gui
 
 |Tipology|Package name|Description|version|source|link|notes|menu entry|license|
 |Database|pgadmin3|database design and management application for use with PostgreSQL|1.20.0~beta2-1|repos|http://www.pgadmin.org/|This software is in ArcheOS since v 1|yes|PostgreSQL License|
