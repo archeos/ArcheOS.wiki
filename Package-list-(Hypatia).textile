@@ -18,6 +18,7 @@ Changelog: PgModeler replace PgDesigner
 |Database|phpPgAdmin|web-based administration tool for PostgreSQL|5.1-1.1|repos|http://phppgadmin.sourceforge.net/doku.php|This software is in ArcheOS since v 1|yes|GPL|
 |Database|PostgreSQL|object-relational SQL database|9.4+165|repos|http://www.postgresql.org/|This software is in ArcheOS since v 1|no|PostgreSQL License|
 |Database|PostGIS|geographic objects support for PostgreSQL|2.1.4+dfsg-3|repos|http://postgis.refractions.net/|This software is in ArcheOS since v 1|no|GPL|
+|Database|shp2pgsql-gui|gimports shapefiles into PGSQL database||repos||This software is in ArcheOS since v 6|no|CC-BY|
 |Database|sqlite3|Embeddable SQL Database|3.8.7.1-1+deb8u1|repos|http://www.sqlite.org/||no|Public Domain|
 |Database|SQLite Browser|DB Browser for SQLite is a high quality, visual, open source tool to create, design, and edit database files compatible with SQLite.|3.2.0-1|repos|http://sqlitebrowser.org/|It is the evolution of the old SQLite Data Browser (of ArcheOS Caesar and Theodoric)|yes|GPLv3; Mozilla Public License v2|
 |Database|spatialite|the SpatiaLite extension enables SQLite to support spatial data too|4.1.1-4|repos|https://www.gaia-gis.it/fossil/spatialite-tools/index||no|GPLv3|
