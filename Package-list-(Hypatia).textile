@@ -69,7 +69,7 @@ Hardware group is reviewed. TOPS comes now up to date from Jessie's repos. Cura 
 SfM - MVS
 SfM - MVS software to perform archaeological 3D documentation.
 
-|SfM - MVS|bundlersfm|||packaged|||
+|SfM - MVS|bundlersfm|structure-from-motion system for unordered image collection||packaged|http://phototour.cs.washington.edu/bundler/|GUI under development by Alessandro||
 |SfM - MVS|cmvspmvs|||packaged|||
 |SfM - MVS|ppt|||packaged|||
 |SfM - MVS|ppt-gui|||packaged|||
@@ -112,7 +112,6 @@ Office utilities
 |Office|JabRef|JabRef is an open source bibliography reference manager for BibTex|2.6|repos|http://jabref.sourceforge.net/||yes|
 
 
-|SfM|Bundler|structure-from-motion system for unordered image collections|0.3|packaged|http://phototour.cs.washington.edu/bundler/|GUI under development by Alessandro||
 |Statistic|R|GNU R statistical computation and graphics system|2.9.2-3|repos|http://www.r-project.org/|repos or repackaged with all useful CRAN packages (see [[Rcheo_packages]])|yes|
 |Internet|Icedove|Icedove is an unbranded Thunderbird mail client suitable for free distribution|2.0.0.22-0lenny1|repos|http://packages.debian.org/squeeze/icedove||yes|
 |Internet|Kompozer|WYSIWYG web page editing|0.8b1|repos|http://kompozer.net/||yes|
