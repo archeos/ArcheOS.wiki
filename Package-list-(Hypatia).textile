@@ -128,7 +128,6 @@ WebGIS applications.
 |WebGIS|pmapper|framework intended to offer broad functionality and multiple configurations in order to facilitate the setup of a MapServer application based on PHP/MapScript|4.0-beta|repos|http://www.pmapper.net/download.shtml||no, but we can insert a webpage as an example|
 |WebGIS|GeoServer|GeoServer is an open source software server written in Java that allows users to share and edit geospatial data|2.0.2|packaged|http://geoserver.org/display/GEOS/Welcome|Probabily /etc/init.d/... has to be modified in order to start geoserver at the beginning|no, but we can insert a webpage as an example|
 |WebGIS|MapServer|MapServer is an Open Source platform for publishing spatial data and interactive mapping applications to the web|5.6.5|repos|http://mapserver.org/||no, but we can insert a webpage as an example|
-|Utility |git|fast, scalable, distributed revision control system|1:2.1.4-2.1|repos|"http://git-scm.com/":http://git-scm.com/|used to build the distro|no|GPLv2, LGPLv2.1|
 
 SOFTWARE DISMISSED
 
@@ -141,4 +140,5 @@ SOFTWARE DISMISSED
 |Photogrammetry|stereo|Stereo is software that allows the user to obtain dimensional data of 3D objects or surfaces within stereo photographs or images.|0.2b-1|packaged|http://stereo.sourceforge.net//spatialite/||yes|
 |Photogrammetry|e-foto|free digital photogrammetric workstation|0.1|packaged|http://www.efoto.eng.uerj.br/||yes, for each module|
 |Single View Reconstruction|jSVR|implementation of the single view reconstruction technique in Java|0.5beta|packaged|http://svr.sourceforge.net/node8.php||yes|
+|Utility |git|fast, scalable, distributed revision control system|1:2.1.4-2.1|repos|"http://git-scm.com/":http://git-scm.com/|used to build the distro|no|GPLv2, LGPLv2.1|
 
