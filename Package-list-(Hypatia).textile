@@ -94,7 +94,8 @@ Different kind of graphics software useful in archaeology. Dropped WhiteDune fro
 Mesh Editing
 Software for mesh-editing (3D archaeological documentation post-processing)
 
-|Laserscan|MeshLab|System for processing and editing triangular meshes|1.2.2-1|repos|http://meshlab.sourceforge.net/||yes|
+|Mesh editign|MeshLab|System for processing and editing triangular meshes|1.2.2-1||http://meshlab.sourceforge.net/||yes|
+|Mesh editing|MeshLab|System for processing and editing triangular meshes|||||yes|
 
 Virtual Globe
 a selection of Virtual globe for GIS data visualization
