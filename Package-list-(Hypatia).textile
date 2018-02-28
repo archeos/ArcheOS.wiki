@@ -111,8 +111,12 @@ Office utilities
 |Office|texlive-fonts-extra|Tex package for extra fonts (e.g. greek, hieroglyph, linearA & B, etruscan, aramaic, ugarite, etc.)|2009-10|repos|http://packages.debian.org/squeeze/texlive-fonts-extra||no|
 |Office|JabRef|JabRef is an open source bibliography reference manager for BibTex|2.6|repos|http://jabref.sourceforge.net/||yes|
 
+Statistics
+Software for statistics analysis
 
 |Statistic|R|GNU R statistical computation and graphics system|2.9.2-3|repos|http://www.r-project.org/|repos or repackaged with all useful CRAN packages (see [[Rcheo_packages]])|yes|
+
+
 |Internet|Icedove|Icedove is an unbranded Thunderbird mail client suitable for free distribution|2.0.0.22-0lenny1|repos|http://packages.debian.org/squeeze/icedove||yes|
 |Internet|Kompozer|WYSIWYG web page editing|0.8b1|repos|http://kompozer.net/||yes|
 |Photogrammetry|stereo|Stereo is software that allows the user to obtain dimensional data of 3D objects or surfaces within stereo photographs or images.|0.2b-1|packaged|http://stereo.sourceforge.net//spatialite/||yes|
