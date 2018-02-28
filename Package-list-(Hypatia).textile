@@ -92,6 +92,8 @@ Different kind of graphics software useful in archaeology. Dropped WhiteDune fro
 |Vector graphic|Inkscape|vector-based drawing program|0.46-9|repos|http://www.inkscape.org/||yes|
 |Vector graphic|Stippler|stippling software for non-photorealistic shading|1.0|packaged||GUI under development by Alessandro||
 
+|Voxel|ParaView|open-source, multi-platform data analysis and visualization application|3.6.1|repos|http://www.paraview.org/||yes|
+
 Mesh Editing
 Software for mesh-editing (3D archaeological documentation post-processing)
 
@@ -119,13 +121,9 @@ Software for statistics analysis
 
 |Statistic|R|GNU R statistical computation and graphics system|2.9.2-3|repos|http://www.r-project.org/|repos or repackaged with all useful CRAN packages (see [[Rcheo_packages]])|yes|
 
+WebGIS
+WebGIS applications.
 
-
-
-
-
-
-|Voxel|ParaView|open-source, multi-platform data analysis and visualization application|3.6.1|repos|http://www.paraview.org/||yes|
 |WebGIS|josm|JOSM is an editor for OpenStreetMap (OSM) written in Java|0.0.svn3329-1|repos|http://josm.openstreetmap.de/||yes|
 |WebGIS|pmapper|framework intended to offer broad functionality and multiple configurations in order to facilitate the setup of a MapServer application based on PHP/MapScript|4.0-beta|repos|http://www.pmapper.net/download.shtml||no, but we can insert a webpage as an example|
 |WebGIS|GeoServer|GeoServer is an open source software server written in Java that allows users to share and edit geospatial data|2.0.2|packaged|http://geoserver.org/display/GEOS/Welcome|Probabily /etc/init.d/... has to be modified in order to start geoserver at the beginning|no, but we can insert a webpage as an example|
