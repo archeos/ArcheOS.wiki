@@ -75,7 +75,11 @@ SfM - MVS software to perform archaeological 3D documentation.
 |SfM - MVS|ppt-gui|||packaged|||
 |SfM - MVS|ppt-vlfeat|||packaged|||
 
+Graphics
+Different kind of graphics software usefull in archaeology
+
 |3D graphic|Blender|Very fast and versatile 3D modeller/renderer|2.49+dfsg-2|repos|http://www.blender.org/||yes|
+|3D graphic|blender-ogrexml-1.9|exporter for ogre||repos||||
 |3D graphic|MakeHuman|software for the modelling of 3-Dimensional humanoid characters|1.0 alpha3b|repos|http://www.makehuman.org/blog/index.php||yes|
 |3D graphic|WhiteDune|graphical VRML97 viewer, editor, 3D modeller and animation tool|0.28.14-1|repos|http://vrml.cip.ica.uni-stuttgart.de/dune/||yes|
 |3D graphic|Virtual Terrain Project|Software to develop 3D digital form. CAD, GIS, visual simulation, surveying and remote sensing, etc...|1.11|packaged|http://vterrain.org/||no|
