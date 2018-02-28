@@ -84,6 +84,7 @@ Different kind of graphics software useful in archaeology. Dropped WhiteDune fro
 |Single View Reconstruction|BLAM|implementation of the single view reconstruction technique in Blender||to be packaged|https://github.com/stuffmatic/blam|||
 
 |Raster graphic|GIMP|the GNU Image Manipulation Program|2.6|repos|http://www.gimp.org/||yes|
+|Raster graphic|Imagemagick|||repos|||yes|
 
 
 |Viewer|GwenView|image viewer for KDE 4|4.3.1-1|repos|http://gwenview.sourceforge.net/|Available by default|yes|
