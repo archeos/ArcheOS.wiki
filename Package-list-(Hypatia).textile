@@ -131,6 +131,11 @@ WebGIS applications.
 |WebGIS|MapServer-bin|MapServer is an Open Source platform for publishing spatial data and interactive mapping applications to the web|5.6.5|repos|http://mapserver.org/||no, but we can insert a webpage as an example|
 |WebGIS|cgi-mapServer|MapServer is an Open Source platform for publishing spatial data and interactive mapping applications to the web|5.6.5|repos|http://mapserver.org/||no, but we can insert a webpage as an example|
 
+Utilities
+Various utilities
+
+|package management|snapd|Snaps are containerised software packages that are simple to create and install.||repos|https://snapcraft.io/||no|
+
 SOFTWARE DISMISSED
 
 |Tipology|Package name|Description|version|source|link|notes|menu entry|license|
