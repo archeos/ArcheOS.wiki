@@ -131,6 +131,11 @@ WebGIS applications.
 |WebGIS|MapServer-bin|MapServer is an Open Source platform for publishing spatial data and interactive mapping applications to the web|5.6.5|repos|http://mapserver.org/||no, but we can insert a webpage as an example|
 |WebGIS|cgi-mapServer|MapServer is an Open Source platform for publishing spatial data and interactive mapping applications to the web|5.6.5|repos|http://mapserver.org/||no, but we can insert a webpage as an example|
 
+Web 3D
+Web applications to share 3D archaeological contents.
+
+|Web 3D|3DHOP|||packaged||||
+
 Utilities
 Various utilities
 
