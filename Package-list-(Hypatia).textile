@@ -37,15 +37,14 @@ Changelog: Tellervo Desktop replaces Corina (no more developed). Added Tricycle 
 
 GIS
 This group is reviewed. Main question:
-1. Which version of GRASS GIS should we provide?
-2. Should we go on in keeping OpenJUMP in ArcheOS?
 3. Spatialite-GIS is really necessary?
 OpenJUMP and Spatialite-GIS should be packaged
 
 Changelog: Up to now there are no changes in this session (SAGA and uDIG are dismissed since ArcheOS Theodoric)
 
 |Tipology|Package name|Description|version|source|link|notes|menu entry|license|
-|GIS|GRASS|Geographic Resources Analysis Support System|6.4.4-1|repos|http://grass.itc.it/|We should consider also v 7|yes|GPL|
+|GIS|GRASS|Geographic Resources Analysis Support System||repos|http://grass.itc.it/||yes|GPL|
+|GIS|GRASS-GUI|Geographic Resources Analysis Support System GUI||repos|http://grass.itc.it/||yes|GPL|
 |GIS|OpenJump|OpenJUMP is an open source Geographic Information System (GIS) written in the Java programming language|1.3|packaged|http://jump-pilot.sourceforge.net/|we should consider the possibility to drop this software|to be packaged|yes|GPL|
 |GIS|QGIS|user friendly Open Source Geographic Information System|1.3.0|repos|http://www.qgis.org/|it could just replace openjump, thanks to the new drawing tools|yes|GPL|
 |GIS|gvSIG|tool oriented to manage geographic information|1.9|packaged|http://www.gvsig.gva.es/inicio-gvsig/|It is necessary to add the 3D extension|yes|GPL|
