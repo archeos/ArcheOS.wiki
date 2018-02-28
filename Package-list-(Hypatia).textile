@@ -91,6 +91,11 @@ Different kind of graphics software useful in archaeology. Dropped WhiteDune fro
 |Vector graphic|Inkscape|vector-based drawing program|0.46-9|repos|http://www.inkscape.org/||yes|
 |Vector graphic|Stippler|stippling software for non-photorealistic shading|1.0|packaged||GUI under development by Alessandro||
 
+Mesh Editing
+Software for mesh-editing (3D archaeological documentation post-processing)
+
+|Laserscan|MeshLab|System for processing and editing triangular meshes|1.2.2-1|repos|http://meshlab.sourceforge.net/||yes|
+
 Virtual Globe
 a selection of Virtual globe for GIS data visualization
 
@@ -99,7 +104,7 @@ a selection of Virtual globe for GIS data visualization
 
 
 
-|Laserscan|MeshLab|System for processing and editing triangular meshes|1.2.2-1|repos|http://meshlab.sourceforge.net/||yes|
+
 |Office|Scribus|Open Source Desktop Page Layout|1.3.3.13.dfsg~ svn20081228-2|repos|http://www.scribus.net/||yes|
 |Office|OpenOffice|open-source office software suite|3.1.1|repos|http://www.openoffice.org/||yes|
 |Office|Texmaker|Texmaker is a free, modern and cross-platform LaTeX editor|2.1|repos|http://www.xm1math.net/texmaker/||yes|
