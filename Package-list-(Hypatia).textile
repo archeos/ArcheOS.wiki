@@ -127,7 +127,8 @@ WebGIS applications.
 |WebGIS|josm|JOSM is an editor for OpenStreetMap (OSM) written in Java|0.0.svn3329-1|repos|http://josm.openstreetmap.de/||yes|
 |WebGIS|pmapper|framework intended to offer broad functionality and multiple configurations in order to facilitate the setup of a MapServer application based on PHP/MapScript|4.0-beta|repos|http://www.pmapper.net/download.shtml||no, but we can insert a webpage as an example|
 |WebGIS|GeoServer|GeoServer is an open source software server written in Java that allows users to share and edit geospatial data|2.0.2|packaged|http://geoserver.org/display/GEOS/Welcome|Probabily /etc/init.d/... has to be modified in order to start geoserver at the beginning|no, but we can insert a webpage as an example|
-|WebGIS|MapServer|MapServer is an Open Source platform for publishing spatial data and interactive mapping applications to the web|5.6.5|repos|http://mapserver.org/||no, but we can insert a webpage as an example|
+|WebGIS|MapServer-bin|MapServer is an Open Source platform for publishing spatial data and interactive mapping applications to the web|5.6.5|repos|http://mapserver.org/||no, but we can insert a webpage as an example|
+|WebGIS|cgi-mapServer|MapServer is an Open Source platform for publishing spatial data and interactive mapping applications to the web|5.6.5|repos|http://mapserver.org/||no, but we can insert a webpage as an example|
 
 SOFTWARE DISMISSED
 
