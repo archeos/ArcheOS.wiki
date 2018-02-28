@@ -81,6 +81,7 @@ Different kind of graphics software useful in archaeology. Dropped WhiteDune fro
 |3D graphic|Blender|Very fast and versatile 3D modeller/renderer|2.49+dfsg-2|repos|http://www.blender.org/||yes|
 |3D graphic|blender-ogrexml-1.9|exporter for ogre||repos||||
 |3D graphic|MakeHuman|software for the modelling of 3-Dimensional humanoid characters|1.0 alpha3b|repos|http://www.makehuman.org/blog/index.php||yes|
+|Single View Reconstruction|BLAM|implementation of the single view reconstruction technique in Blender||to be packaged|https://github.com/stuffmatic/blam|||
 
 |Raster graphic|GIMP|the GNU Image Manipulation Program|2.6|repos|http://www.gimp.org/||yes|
 
@@ -110,6 +111,8 @@ Office utilities
 |Office|Texmaker|Texmaker is a free, modern and cross-platform LaTeX editor|2.1|repos|http://www.xm1math.net/texmaker/||yes|
 |Office|texlive-fonts-extra|Tex package for extra fonts (e.g. greek, hieroglyph, linearA & B, etruscan, aramaic, ugarite, etc.)|2009-10|repos|http://packages.debian.org/squeeze/texlive-fonts-extra||no|
 |Office|JabRef|JabRef is an open source bibliography reference manager for BibTex|2.6|repos|http://jabref.sourceforge.net/||yes|
+|Internet|Icedove|Icedove is an unbranded Thunderbird mail client suitable for free distribution|2.0.0.22-0lenny1|repos|http://packages.debian.org/squeeze/icedove||yes|
+|Internet|Kompozer|WYSIWYG web page editing|0.8b1|repos|http://kompozer.net/||yes|
 
 Statistics
 Software for statistics analysis
@@ -117,11 +120,11 @@ Software for statistics analysis
 |Statistic|R|GNU R statistical computation and graphics system|2.9.2-3|repos|http://www.r-project.org/|repos or repackaged with all useful CRAN packages (see [[Rcheo_packages]])|yes|
 
 
-|Internet|Icedove|Icedove is an unbranded Thunderbird mail client suitable for free distribution|2.0.0.22-0lenny1|repos|http://packages.debian.org/squeeze/icedove||yes|
-|Internet|Kompozer|WYSIWYG web page editing|0.8b1|repos|http://kompozer.net/||yes|
-|Photogrammetry|stereo|Stereo is software that allows the user to obtain dimensional data of 3D objects or surfaces within stereo photographs or images.|0.2b-1|packaged|http://stereo.sourceforge.net//spatialite/||yes|
-|Photogrammetry|e-foto|free digital photogrammetric workstation|0.1|packaged|http://www.efoto.eng.uerj.br/||yes, for each module|
-|Single View Reconstruction|jSVR|implementation of the single view reconstruction technique in Java|0.5beta|packaged|http://svr.sourceforge.net/node8.php||yes|
+
+
+
+
+
 |Voxel|ParaView|open-source, multi-platform data analysis and visualization application|3.6.1|repos|http://www.paraview.org/||yes|
 |WebGIS|josm|JOSM is an editor for OpenStreetMap (OSM) written in Java|0.0.svn3329-1|repos|http://josm.openstreetmap.de/||yes|
 |WebGIS|pmapper|framework intended to offer broad functionality and multiple configurations in order to facilitate the setup of a MapServer application based on PHP/MapScript|4.0-beta|repos|http://www.pmapper.net/download.shtml||no, but we can insert a webpage as an example|
@@ -137,4 +140,7 @@ SOFTWARE DISMISSED
 |3D graphic|Virtual Terrain Project|Software to develop 3D digital form. CAD, GIS, visual simulation, surveying and remote sensing, etc...|1.11|packaged|http://vterrain.org/||no|
 |Vector graphiv|Alchemy|drawing program for hand-made sketch|0.08|packaged|http://al.chemy.org/||yes|
 |Utility|Marble|Marble is a Virtual Globe and World Atlas|0.8.0|repos|http://edu.kde.org/marble/||yes|
+|Photogrammetry|stereo|Stereo is software that allows the user to obtain dimensional data of 3D objects or surfaces within stereo photographs or images.|0.2b-1|packaged|http://stereo.sourceforge.net//spatialite/||yes|
+|Photogrammetry|e-foto|free digital photogrammetric workstation|0.1|packaged|http://www.efoto.eng.uerj.br/||yes, for each module|
+|Single View Reconstruction|jSVR|implementation of the single view reconstruction technique in Java|0.5beta|packaged|http://svr.sourceforge.net/node8.php||yes|
 
