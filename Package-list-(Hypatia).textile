@@ -27,7 +27,7 @@ Changelog: PgModeler replace PgDesigner; Added shp2pgsql and shp2pgsql-gui
 
 DENDROCHRONOLOGY
 This group is reviewed both of the software need packaging for ArcheOS-next.
-Changelog: Tellervo Desktop replaces Corina (no more developed). Added Tricycle (to convert data format)
+Changelog: Tellervo Desktop replaces Corina (no more developed). Added Tricycle (to convert data format); added detrendeR; added Dplr
 
 |Tipology|Package name|Description|version|source|link|notes|menu entry|license|
 |Dendrochronology|DetrendeR|Simple GUI to perform some standard tree-ring analyses||?|https://cran.r-project.org/web/packages/detrendeR/index.html/||?|GPLv3|
