@@ -51,7 +51,7 @@ Changelog: Up to now there are no changes in this session (SAGA and uDIG are dis
 |GIS|spatialite-gis|An elementary simple, minimalistic GIS tool built on the top of SpatiaLite|1.0-ALPHA-1|to be packaged|http://www.gaia-gis.it/spatialite/|We should consider if this software is really needed|yes|GPL|
 
 GPS
-This group is reviewed the only software is already packaged. Added GPSBabel-GUI
+This group is reviewed the only software is already packaged. Added GPSBabel-GUI; added RTLIB (To be packaged
 
 |Tipology|Package name|Description|version|source|link|notes|menu entry|license|
 |GPS|GPSBabel|Free software for GPS data conversion and transfer|1.5.0-3|repos|http://www.gpsbabel.org/download.html|Used to download data from GPS devices and to convert formats|yes|
@@ -59,9 +59,10 @@ This group is reviewed the only software is already packaged. Added GPSBabel-GUI
 |GPS|RTKLIB|RTKLIB is an open source program package for standard and precise positioning with GNSS (global navigation satellite system)|to be packaged|http://www.rtklib.com/|Used to download data from GPS devices and to convert formats|yes|
 
 HARDWARE
-Hardware group is reviewed. TOPS comes now up to date from Jessie's repos. Cura comes from the official package in the website, but we could try to convert to source. It woul be nice to add a software for UAVs, like APM planner.
+Hardware group is reviewed. TOPS comes now up to date from Jessie's repos. Cura comes from the official package in the website, but we could try to convert to source. It woul be nice to add a software for UAVs, like APM planner. Added Comeasy
 
 |Tipology|Package name|Description|version|source|link|notes|menu entry|license|
+|Hardware|ComeEasy|Serial communication program used for total station - pc communication. ||packaged|https://github.com/zsiki/ComEasy|yes|GPL?|
 |Hardware|Total Open Station|Software to download and convert data from Total Stations|0.3-4|repos|http://tops.iosa.it/|It seems to miss a menu entry|yes|GPL?|
 |Hardware|Cura|3D printing software|0.3-4|official binary package|http://tops.iosa.it/||yes|Afero GPL?|
 
