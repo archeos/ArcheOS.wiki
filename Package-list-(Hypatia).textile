@@ -109,8 +109,9 @@ Office utilities
 |Office|LibreOffice|office software suite||repos|||yes|
 |Office|Texmaker|Texmaker is a free, modern and cross-platform LaTeX editor|2.1|repos|http://www.xm1math.net/texmaker/||yes|
 |Office|texlive-fonts-extra|Tex package for extra fonts (e.g. greek, hieroglyph, linearA & B, etruscan, aramaic, ugarite, etc.)|2009-10|repos|http://packages.debian.org/squeeze/texlive-fonts-extra||no|
-
 |Office|JabRef|JabRef is an open source bibliography reference manager for BibTex|2.6|repos|http://jabref.sourceforge.net/||yes|
+
+
 |SfM|Bundler|structure-from-motion system for unordered image collections|0.3|packaged|http://phototour.cs.washington.edu/bundler/|GUI under development by Alessandro||
 |Statistic|R|GNU R statistical computation and graphics system|2.9.2-3|repos|http://www.r-project.org/|repos or repackaged with all useful CRAN packages (see [[Rcheo_packages]])|yes|
 |Internet|Icedove|Icedove is an unbranded Thunderbird mail client suitable for free distribution|2.0.0.22-0lenny1|repos|http://packages.debian.org/squeeze/icedove||yes|
