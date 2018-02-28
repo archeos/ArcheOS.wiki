@@ -84,13 +84,16 @@ Different kind of graphics software useful in archaeology. Dropped WhiteDune fro
 
 |Raster graphic|GIMP|the GNU Image Manipulation Program|2.6|repos|http://www.gimp.org/||yes|
 
+
+|Viewer|GwenView|image viewer for KDE 4|4.3.1-1|repos|http://gwenview.sourceforge.net/|Available by default|yes|
+|Viewer|Geequie|image viewer and manager||repos||||
+
 Virtual Globe
 a selection of Virtual globe for GIS data visualization
 
 |3Virtual Globe|Cesium|||||||
 
 
-|Viewer|GwenView|image viewer for KDE 4|4.3.1-1|repos|http://gwenview.sourceforge.net/|Available by default?|yes|
 |Vector graphiv|Alchemy|drawing program for hand-made sketch|0.08|packaged|http://al.chemy.org/||yes|
 |Vector graphic|Inkscape|vector-based drawing program|0.46-9|repos|http://www.inkscape.org/||yes|
 |Vector graphic|Stippler|stippling software for non-photorealistic shading|1.0|packaged||GUI under development by Alessandro||
