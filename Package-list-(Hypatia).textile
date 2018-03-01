@@ -121,6 +121,7 @@ Statistics
 Software for statistics analysis
 
 |Statistic|R|GNU R statistical computation and graphics system|2.9.2-3|repos|http://www.r-project.org/|repos or repackaged with all useful CRAN packages (see [[Rcheo_packages]])|yes|
+|Statistic|R Commander|GUI for R||repos|||yes|
 
 WebGIS
 WebGIS applications.
