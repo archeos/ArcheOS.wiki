@@ -74,6 +74,9 @@ SfM - MVS software to perform archaeological 3D documentation.
 |SfM - MVS|ppt-gui|||packaged|||
 |SfM - MVS|ppt-vlfeat|||packaged|||
 |SfM - MVS|micmac|||packaged|||
+|SfM - MVS|MVE|||packaged|||
+|SfM - MVS|openmvg|||packaged|||
+|SfM - MVS|openmvg-gui|||packaged|||
 
 Graphics
 Different kind of graphics software useful in archaeology. Dropped WhiteDune from 3D section;
