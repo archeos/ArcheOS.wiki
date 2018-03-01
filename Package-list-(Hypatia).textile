@@ -71,6 +71,7 @@ SfM - MVS software to perform archaeological 3D documentation.
 |SfM - MVS|ppt|||packaged|||
 |SfM - MVS|ppt-gui|||packaged|||
 |SfM - MVS|ppt-vlfeat|||packaged|||
+|SfM - MVS|micmac|||packaged|||
 
 Graphics
 Different kind of graphics software useful in archaeology. Dropped WhiteDune from 3D section;
@@ -113,6 +114,7 @@ Office utilities
 |Office|JabRef|JabRef is an open source bibliography reference manager for BibTex|2.6|repos|http://jabref.sourceforge.net/||yes|
 |Internet|Icedove|Icedove is an unbranded Thunderbird mail client suitable for free distribution|2.0.0.22-0lenny1|repos|http://packages.debian.org/squeeze/icedove||yes|
 |Internet|Kompozer|WYSIWYG web page editing|0.8b1|repos|http://kompozer.net/||yes|
+|Office|RedNotebook|notebook with calendar|||||yes|
 
 Statistics
 Software for statistics analysis
