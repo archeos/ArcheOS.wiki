@@ -69,6 +69,7 @@ SfM - MVS software to perform archaeological 3D documentation.
 
 |SfM - MVS|bundlersfm|structure-from-motion system for unordered image collection||packaged|http://phototour.cs.washington.edu/bundler/|GUI under development by Alessandro||
 |SfM - MVS|cmvspmvs|||packaged|||
+|SfM - MVS|cmvspmvs-fork|fork to package openmvg-gui||packaged|developed by Alessandro Bezzi||
 |SfM - MVS|ppt|||packaged|||
 |SfM - MVS|ppt-gui|||packaged|||
 |SfM - MVS|ppt-vlfeat|||packaged|||
