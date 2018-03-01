@@ -114,7 +114,7 @@ Office utilities
 |Office|texlive-fonts-extra|Tex package for extra fonts (e.g. greek, hieroglyph, linearA & B, etruscan, aramaic, ugarite, etc.)|2009-10|repos|http://packages.debian.org/squeeze/texlive-fonts-extra||no|
 |Office|JabRef|JabRef is an open source bibliography reference manager for BibTex|2.6|repos|http://jabref.sourceforge.net/||yes|
 |Internet|Icedove|Icedove is an unbranded Thunderbird mail client suitable for free distribution|2.0.0.22-0lenny1|repos|http://packages.debian.org/squeeze/icedove||yes|
-|Internet|Kompozer|WYSIWYG web page editing|0.8b1|repos|http://kompozer.net/||yes|
+|Internet|BlueFish|WYSIWYG web page editing||repos||||
 |Office|RedNotebook|notebook with calendar|||||yes|
 
 Statistics
